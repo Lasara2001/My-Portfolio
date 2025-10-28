@@ -32,9 +32,9 @@ export default function Skillssection() {
               },
               {
                 icon: <FaJs className="text-5xl text-yellow-400 mb-3" />,
-                title: "JavaScript",
+                title: "Flutter",
                 type: "Frontend",
-                desc: "Core scripting for web interactivity and logic."
+                desc: "Building natively compiled applications for mobile, web, and desktop from a single codebase."
               },
               {
                 icon: <FaHtml5 className="text-5xl text-orange-500 mb-3" />,
@@ -86,7 +86,7 @@ export default function Skillssection() {
         <strong>Education</strong> <br />
         Information Technology at the Institute of Technology,<br />
         University of Moratuwa<br/>
-        2023 Present<br/>
+        2025 Present<br/>
         Pursuing a comprehensive degree program focused on software engineering, web development, database system and modern computing technologies. <br/>Gained hands-on experience through academic projects, group work and practical labs, with a strong emphasis on user-centered design and real-world application development.
       </p>
     ),
@@ -94,7 +94,7 @@ export default function Skillssection() {
     Goals: (
       <p>
         <strong>Career Aspiration</strong> <br />
-        To become a full-stack developer focused on user-centered design.
+        To become a Software Engineer focused on user-centered design.
       </p>
     )
   };

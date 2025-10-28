@@ -16,18 +16,18 @@ const Projects = () => {
             <div className="flex items-center justify-center mb-4">
               <img
                 src="Image1.jpg"
-                alt="Project 1"
+                alt="Maternal & Child Healthcare System"
                 className="w-full h-40 object-cover rounded-lg shadow"
               />
             </div>
-            <h3 className="text-2xl font-bold text-indigo-800 mb-3 text-center">Project 01</h3>
+            <h3 className="text-2xl font-bold text-indigo-800 mb-3 text-center">BloomCare+</h3>
             <p className="text-gray-700 mb-6 text-center">
-              A web app for task management .
-              Tech: React, Node.js
+              A Mobile Application for Maternal & Child Healthcare (BloomCare+)
+              Tech: Flutter, Spring boot, MySQL
             </p>
             <div className="flex justify-center">
               <a
-                href="#"
+                href="https://github.com/MohanathasThujeeban/maternal_health.git"
                 className="inline-block px-6 py-2 bg-gradient-to-r from-indigo-600 to-pink-500 text-white font-semibold rounded-full shadow hover:from-pink-500 hover:to-yellow-400 hover:scale-105 transition-all"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -41,18 +41,18 @@ const Projects = () => {
             <div className="flex items-center justify-center mb-4">
               <img
                 src="Image2.jpg"
-                alt="Project 2"
+                alt="Expense Tracker Web Application"
                 className="w-full h-40 object-cover rounded-lg shadow"
               />
             </div>
-            <h3 className="text-2xl font-bold text-indigo-800 mb-3 text-center">Project 02</h3>
+            <h3 className="text-2xl font-bold text-indigo-800 mb-3 text-center">Expense Tracker</h3>
             <p className="text-gray-700 mb-6 text-center">
-              Portfolio Website.
-              Tech: React, Tailwind CSS
+              Expense Tracker Web Application to manage personal finances.
+              Tech: React, Express js, MySQL 
               </p>
             <div className="flex justify-center">
               <a
-                href="#"
+                href="https://github.com/Lasara2001/Expense-Tracker.git"
                 className="inline-block px-6 py-2 bg-gradient-to-r from-indigo-600 to-pink-500 text-white font-semibold rounded-full shadow hover:from-pink-500 hover:to-yellow-400 hover:scale-105 transition-all"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -66,18 +66,18 @@ const Projects = () => {
             <div className="flex items-center justify-center mb-4">
               <img
                 src="Image3.jpeg"
-                alt="Project 3"
+                alt="Weather App"
                 className="w-full h-40 object-cover rounded-lg shadow"
               />
             </div>
-            <h3 className="text-2xl font-bold text-indigo-800 mb-3 text-center">Project 03</h3>
+            <h3 className="text-2xl font-bold text-indigo-800 mb-3 text-center">Weather App</h3>
             <p className="text-gray-700 mb-6 text-center">
               Weather App using API integration.
-              Tech: React, OpenWeather API
+              Tech: Flutter, OpenWeather API
               </p>
             <div className="flex justify-center">
               <a
-                href="#"
+                href="https://github.com/Lasara2001/Weather-App.git"
                 className="inline-block px-6 py-2 bg-gradient-to-r from-indigo-600 to-pink-500 text-white font-semibold rounded-full shadow hover:from-pink-500 hover:to-yellow-400 hover:scale-105 transition-all"
                 target="_blank"
                 rel="noopener noreferrer"

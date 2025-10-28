@@ -11,12 +11,12 @@ const About = () => {
             About Me
           </h2>
           <p className="text-xl mb-6 leading-relaxed">
-            Hello! I’m <span className="font-semibold text-blue-800">Sanduni Lasara</span>, a passionate developer dedicated to building beautiful and functional web applications.
+            Hello! I’m <span className="font-semibold text-blue-800">Sanduni Lasara</span>, a passionate developer dedicated to building beautiful and functional mobile and web applications.
           </p>
           <ul className="mb-6 space-y-2 text-lg">
             <li>
               <span className="inline-block w-3 h-3 bg-blue-700 rounded-full mr-2"></span>
-              Frontend Development Enthusiast
+              Mobile Development Advocate
             </li>
             <li>
               <span className="inline-block w-3 h-3 bg-purple-700 rounded-full mr-2"></span>
@@ -24,7 +24,7 @@ const About = () => {
             </li>
             <li>
               <span className="inline-block w-3 h-3 bg-pink-500 rounded-full mr-2"></span>
-              Always Learning & Exploring New Tech
+              Frontend Development Enthusiast
             </li>
           </ul>
           <p className="text-lg text-gray-700 mb-8">
