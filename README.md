@@ -162,6 +162,8 @@ This project is [MIT](LICENSE) licensed.
 **Lasara2001**
 - GitHub: [@Lasara2001](https://github.com/Lasara2001)
 
+- Deployment Link : my-portfolio-9i59.vercel.app
+
 ## ⭐ Show your support
 
 Give a ⭐️ if you like this project!
